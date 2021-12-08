@@ -1,4 +1,4 @@
-# Welcome to the phpSenTri2 Style Sheet/Wiki!
+# Welcome to the phpSenTri2 Style Sheet!
 
 ## This Style Sheet will include:
 * HTML
