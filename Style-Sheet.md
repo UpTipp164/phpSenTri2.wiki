@@ -9,6 +9,10 @@ This Style Sheet will include:
 
 ## Similarities between ALL Languages
 
+### File Naming/Normal Naming Conventions
+
+As of the moment we are not sure what the best naming convention would be for us. Maybe camelCase or PascalCase for functions and basic_library_structure for the actual file names.  We are trying to not mix up conventions and will eventually decide on a proper case.
+
 ### Tabs/Spacing
 
 Throughout all of our code we will use **TABS** for their ease of organization (and because spaces need to be micromanaged).  For reference in our coding boxes we will use TWO spaces to constitute a tab press.
