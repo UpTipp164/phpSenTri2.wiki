@@ -11,7 +11,7 @@ Throughout all of our code we will use **TABS** for their ease of organization (
 
 ## HTML/PHP Formatting
 
-### Tags
+### General Tags
 
 All code for HTML and PHP will follow a similar format for how they are typed out, when you start a tag you will end it on the same indentation:
 ```
@@ -21,6 +21,21 @@ All code for HTML and PHP will follow a similar format for how they are typed ou
     ?>
 </html>
 ```
+
+### Line Tags
+
+IF it is possible to keep tags on one line of code while keeping the code sensible and easy to read, it will be necessary.  This includes parameters inside of tags, try to keep it all on the same line.
+```
+<html>
+  <head>...</head>
+  <body>...</body>
+</html>
+```
+and
+```
+<link href="style.css" rel="stylesheet">
+```
+
 
 
 
