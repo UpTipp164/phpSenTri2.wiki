@@ -13,6 +13,10 @@ This Style Sheet will include:
 
 Throughout all of our code we will use **TABS** for their ease of organization (and because spaces need to be micromanaged).  For reference in our coding boxes we will use TWO spaces to constitute a tab press.
 
+### Comments
+
+Comments are incredibly important and will be used commonly throughout the code to describe the process and functions of each part of the code for both ourselves and the readers.  All comments will follow a spacing rule as in, when possible use single line comments for smaller bits of information and keep them on the same line as the code, and use multiple comment lines when either commenting of pieces of code or when an larger explanation is needed.
+
 
 
 ## HTML/PHP/CSS Formatting
