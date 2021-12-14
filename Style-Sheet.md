@@ -5,9 +5,15 @@ This Style Sheet will include:
 * PHP
 * SQL
 
+
+
 ## Similarities between ALL Languages
 
+### Tabs/Spacing
+
 Throughout all of our code we will use **TABS** for their ease of organization (and because spaces need to be micromanaged).  For reference in our coding boxes we will use TWO spaces to constitute a tab press.
+
+
 
 ## HTML/PHP/CSS Formatting
 
