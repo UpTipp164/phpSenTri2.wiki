@@ -10,6 +10,7 @@ This Style Sheet will include:
 ### Code Headers/Ending
 
 All code for HTML and PHP will follow a similar format for how they are typed out, when you start a tag you will end it on the same indentation:
+
 `<html>
     <?php
         //Code or whatever
