@@ -38,6 +38,15 @@ and
 
 ### Capitalization
 
+Capitalization is incredibly important as it differentiates tags, styles, and bits of code from one another.  In PHP, CSS, and HTML all tags and functions will be in lowercase, only the naming of functions will be in camelCase. 
+```
+<html>
+  <script>
+  </script>
+</html>
+```
+
+
 
 
 
