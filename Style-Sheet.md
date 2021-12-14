@@ -5,6 +5,6 @@ This Style Sheet will include:
 * PHP
 * SQL
 
-##HTML Formatting
+## HTML Formatting
 
 
