@@ -96,8 +96,3 @@ SELECT firstName AS fn
 ```
 At the moment the second method is preferred.
 
-
-
-
-
-
