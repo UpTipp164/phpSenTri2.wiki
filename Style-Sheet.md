@@ -70,6 +70,33 @@ Capitalization is incredibly important as it differentiates tags, styles, and bi
 
 
 
+## SQL Formatting
+
+### Capitalization
+
+SQL immediately differs from the languages with its capitalization, all descriptors and tags in SQL should be fully Capitalized, while the names of columns and functions can be in camelCase or any other case type.
+```
+SELECT * FROM studentsTable;
+INNER JOIN teacherTable on studentsTable;
+```
+
+### Spacing
+
+There are many possible ways to have spacing in SQL, we could keep all "pre semi colons" on one line or we could split queries onto multiple lines and indent them in spaces so that we understand where the new queries end and begin.
+```
+SELECT firstName AS fn FROM staff AS s1 
+  INNER JOIN students AS s2 ON s2.teacherID = s1.staffNum; 
+```
+or
+```
+SELECT firstName AS fn
+  FROM staff AS s1
+  INNER JOIN students AS s2
+    ON s2.teacherID = s1.staffNum; 
+```
+At the moment the second method is preferred.
+
+
 
 
 
